@@ -1,0 +1,8 @@
+# Python 3.13. These are the versions used for the results in the manuscript.
+pandas==2.3.3
+numpy==2.3.5
+statsmodels==0.14.5
+matplotlib==3.10.6
+plot-likert==0.5.0
+jupyterlab==4.4.7
+ipykernel==6.31.0
